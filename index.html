@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Request Details</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #f4f4f4;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 50px auto;
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>Request Details</h2>
+    <p><strong>ID:</strong> <span id="id"></span></p>
+    <p><strong>Name:</strong> <span id="name"></span></p>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    document.getElementById("id").textContent = params.get("id");
+    document.getElementById("name").textContent = params.get("name");
+  </script>
+
+</body>
+</html>
